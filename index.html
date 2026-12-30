@@ -50,6 +50,7 @@
       padding: 8px 16px; font-size: 14px; font-weight: 500; color: var(--fg-muted);
       border-radius: 8px; text-decoration: none; transition: all 0.15s;
     }
+    .nav-links a.btn-primary, .nav-links a.btn-primary:hover { background: var(--accent); color: #fff; }
     .nav-links a:hover { background: var(--bg-alt); color: var(--fg); text-decoration: none; }
     .btn {
       display: inline-flex; align-items: center; gap: 6px;
@@ -194,6 +195,23 @@
     .step h3 { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
     .step p { font-size: 14px; color: var(--fg-muted); max-width: 260px; margin: 0 auto; }
 
+    /* ── Pricing ── */
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .price-card {
+      background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px;
+      padding: 28px 24px; display: flex; flex-direction: column;
+    }
+    .price-card h3 { font-size: 17px; font-weight: 600; }
+    .price-for { font-size: 13px; color: var(--fg-muted); margin: 4px 0 16px; }
+    .price { font-family: var(--font-heading); font-size: 34px; font-weight: 700; line-height: 1.1; }
+    .price-unit { font-size: 13px; color: var(--fg-muted); margin-bottom: 18px; }
+    .price-card ul { list-style: none; margin-bottom: 24px; flex: 1; }
+    .price-card li { font-size: 14px; color: var(--fg-muted); padding: 5px 0 5px 22px; position: relative; }
+    .price-card li::before { content: '✓'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+    .price-card .btn { justify-content: center; }
+    .price-notes { max-width: 760px; margin: 32px auto 0; font-size: 14px; color: var(--fg-muted); text-align: center; }
+    .price-notes p { margin-bottom: 8px; }
+
     /* ── CTA banner ── */
     .cta-banner {
       text-align: center; padding: 80px 24px;
@@ -259,7 +277,7 @@
     .footer-logo { display: flex; align-items: center; gap: 8px; }
     .footer-logo img { height: 28px; filter: invert(1) brightness(2); }
     .footer-logo span { font-family: var(--font-heading); font-size: 16px; font-weight: 600; color: rgba(255,255,255,0.8); }
-    .footer-links { display: flex; gap: 20px; }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; }
     .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 13px; }
     .footer-links a:hover { color: #fff; }
 
@@ -302,6 +320,7 @@
         <a href="#demos">Demos</a>
         <a href="#standards">Standards</a>
         <a href="#tools">Tools</a>
+        <a href="#pricing">Pricing</a>
         <a href="#contact">Contact</a>
         <a href="https://app.mabnas.com" class="btn btn-primary">Sign in</a>
       </div>
@@ -318,7 +337,7 @@
         check, and optimize steel structures in one platform. No black boxes.
       </p>
       <div class="hero-cta">
-        <a href="https://app.mabnas.com" class="btn btn-white">Get started</a>
+        <a href="mailto:info@mabnas.com?subject=Request%20a%2014-day%20trial&amp;body=Name%3A%0D%0ACompany%3A%0D%0ACountry%3A%0D%0AWhat%20I%20design%20%28halls%2C%20bridges%2C%20platforms...%29%3A%0D%0ASoftware%20I%20use%20today%3A%0D%0APlan%20I%20am%20interested%20in%20%28Starter%2C%20Pro%2C%20Company%2C%20Fabrication%29%3A%0D%0A" class="btn btn-white">Request a free trial</a>
         <a href="#demos" class="btn btn-ghost-white">Watch demos ↓</a>
       </div>
     </div>
@@ -340,7 +359,7 @@
         <div class="feature-card">
           <div class="feature-icon">⚡</div>
           <h3>FEM Analysis</h3>
-          <p>Built-in finite element solver (OpenSees). Run linear static analysis, get forces, moments, and deflections — cloud or local on your machine.</p>
+          <p>Mabna's own finite element solver runs on your Windows PC. Get forces, moments, and deflections, with second-order (P-Delta) effects when you need them.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">✓</div>
@@ -519,12 +538,81 @@
     </div>
   </section>
 
+  <!-- ═══ PRICING ═══ -->
+  <section class="section" id="pricing">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2>Pricing</h2>
+        <p>Try the Pro features free for 14 days. No card needed. Your access closes by itself if you do not subscribe.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Starter</h3>
+          <p class="price-for">For one engineer</p>
+          <div class="price">€49</div>
+          <p class="price-unit">per month</p>
+          <ul>
+            <li>1 user, 5 projects</li>
+            <li>3D modelling and loads</li>
+            <li>Analysis on your Windows PC</li>
+            <li>AISC 360-22 checks and reports</li>
+          </ul>
+          <a href="mailto:info@mabnas.com?subject=Request%20a%2014-day%20trial&amp;body=Name%3A%0D%0ACompany%3A%0D%0ACountry%3A%0D%0AWhat%20I%20design%20%28halls%2C%20bridges%2C%20platforms...%29%3A%0D%0ASoftware%20I%20use%20today%3A%0D%0APlan%20I%20am%20interested%20in%20%28Starter%2C%20Pro%2C%20Company%2C%20Fabrication%29%3A%0D%0A" class="btn btn-outline">Request a trial</a>
+        </div>
+        <div class="price-card">
+          <h3>Pro</h3>
+          <p class="price-for">For exchanging models</p>
+          <div class="price">€99</div>
+          <p class="price-unit">per month</p>
+          <ul>
+            <li>Everything in Starter</li>
+            <li>Unlimited projects</li>
+            <li>STAAD and ETABS import and export</li>
+            <li>Tekla import</li>
+          </ul>
+          <a href="mailto:info@mabnas.com?subject=Request%20a%2014-day%20trial&amp;body=Name%3A%0D%0ACompany%3A%0D%0ACountry%3A%0D%0AWhat%20I%20design%20%28halls%2C%20bridges%2C%20platforms...%29%3A%0D%0ASoftware%20I%20use%20today%3A%0D%0APlan%20I%20am%20interested%20in%20%28Starter%2C%20Pro%2C%20Company%2C%20Fabrication%29%3A%0D%0A" class="btn btn-outline">Request a trial</a>
+        </div>
+        <div class="price-card">
+          <h3>Company</h3>
+          <p class="price-for">For engineering offices</p>
+          <div class="price">€199</div>
+          <p class="price-unit">per floating seat, per month</p>
+          <ul>
+            <li>Everything in Pro</li>
+            <li>As many users as you like; seats limit how many work at once</li>
+            <li>Engineering office: review and sign-off</li>
+          </ul>
+          <a href="mailto:info@mabnas.com?subject=Request%20a%2014-day%20trial&amp;body=Name%3A%0D%0ACompany%3A%0D%0ACountry%3A%0D%0AWhat%20I%20design%20%28halls%2C%20bridges%2C%20platforms...%29%3A%0D%0ASoftware%20I%20use%20today%3A%0D%0APlan%20I%20am%20interested%20in%20%28Starter%2C%20Pro%2C%20Company%2C%20Fabrication%29%3A%0D%0A" class="btn btn-outline">Request a trial</a>
+        </div>
+        <div class="price-card">
+          <h3>Company + Fabrication</h3>
+          <p class="price-for">For steel fabricators</p>
+          <div class="price">€699</div>
+          <p class="price-unit">per month, 3 floating seats included</p>
+          <ul>
+            <li>Everything in Company</li>
+            <li>Quotations and purchasing</li>
+            <li>Work orders, cutting lists and nesting</li>
+            <li>Extra seats €99 per month each</li>
+            <li>Starts with a guided pilot</li>
+          </ul>
+          <a href="mailto:info@mabnas.com?subject=Request%20a%2014-day%20trial&amp;body=Name%3A%0D%0ACompany%3A%0D%0ACountry%3A%0D%0AWhat%20I%20design%20%28halls%2C%20bridges%2C%20platforms...%29%3A%0D%0ASoftware%20I%20use%20today%3A%0D%0APlan%20I%20am%20interested%20in%20%28Starter%2C%20Pro%2C%20Company%2C%20Fabrication%29%3A%0D%0A" class="btn btn-outline">Ask about a pilot</a>
+        </div>
+      </div>
+      <div class="price-notes">
+        <p>Prices are in euros. Taxes may be added at checkout, depending on your country.</p>
+        <p>Design checks follow the American code (AISC 360-22). Eurocode checks are not available. Analysis needs a Windows PC.</p>
+        <p>Cancel at any time. See the <a href="refunds.html">refund policy</a> and the <a href="terms.html">terms</a>.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- ═══ CTA BANNER ═══ -->
   <section class="cta-banner">
     <h2>Ready to design smarter?</h2>
     <p>Start using Mabna today — 3D modelling, analysis, and design checks in one platform.</p>
     <div class="hero-cta">
-      <a href="https://app.mabnas.com" class="btn btn-white">Get started</a>
+      <a href="mailto:info@mabnas.com?subject=Request%20a%2014-day%20trial&amp;body=Name%3A%0D%0ACompany%3A%0D%0ACountry%3A%0D%0AWhat%20I%20design%20%28halls%2C%20bridges%2C%20platforms...%29%3A%0D%0ASoftware%20I%20use%20today%3A%0D%0APlan%20I%20am%20interested%20in%20%28Starter%2C%20Pro%2C%20Company%2C%20Fabrication%29%3A%0D%0A" class="btn btn-white">Request a free trial</a>
       <a href="#contact" class="btn btn-ghost-white">Contact us</a>
     </div>
   </section>
@@ -564,9 +652,11 @@
         <a href="#features">Features</a>
         <a href="#demos">Demos</a>
         <a href="#contact">Contact</a>
-        <a href="https://linkedin.com/company/mabna" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://linkedin.com/company/mabnas" target="_blank" rel="noopener">LinkedIn</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
+        <a href="refunds.html">Refunds</a>
+        <a href="#pricing">Pricing</a>
         <a href="#tools">Tools</a>
         <a href="https://app.mabnas.com">Sign in</a>
       </div>
